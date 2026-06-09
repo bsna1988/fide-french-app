@@ -1,0 +1,72 @@
+[
+{"id":1,"level":"A1","type":"message_friend","task":"You cannot attend a birthday party. Explain why, apologize, suggest another day.","must_include":["apology","reason","new date suggestion"]},
+{"id":2,"level":"A1","type":"message_friend","task":"You are late for a meeting. Inform your friend and explain reason.","must_include":["greeting","reason","apology","closing"]},
+{"id":3,"level":"A1","type":"message_friend","task":"Invite a friend to your home this weekend.","must_include":["greeting","invitation","time suggestion","closing"]},
+{"id":4,"level":"A1","type":"message_friend","task":"Cancel a cinema visit and suggest a new date.","must_include":["apology","reason","new date suggestion"]},
+{"id":5,"level":"A1","type":"message_friend","task":"Thank a friend for a gift.","must_include":["greeting","thanks","closing"]},
+{"id":6,"level":"A1","type":"message_friend","task":"Ask a friend for help with homework.","must_include":["greeting","request","polite tone"]},
+{"id":7,"level":"A1","type":"message_friend","task":"Tell a friend you are sick and cannot meet.","must_include":["reason","apology","new plan suggestion"]},
+{"id":8,"level":"A1","type":"message_friend","task":"Ask a friend about their weekend plans.","must_include":["greeting","question","closing"]},
+{"id":9,"level":"A1","type":"message_friend","task":"Invite a friend for a walk in the park.","must_include":["invitation","time suggestion","closing"]},
+{"id":10,"level":"A1","type":"message_friend","task":"Apologize for missing a call.","must_include":["apology","reason","closing"]},
+
+{"id":11,"level":"A2","type":"formal_email","task":"Write to a language school asking about courses, prices, schedule.","must_include":["greeting","purpose","questions","closing"]},
+{"id":12,"level":"A2","type":"formal_email","task":"Ask for information about a gym membership.","must_include":["greeting","purpose","questions","closing"]},
+{"id":13,"level":"A2","type":"formal_email","task":"Write an email to cancel a subscription.","must_include":["greeting","purpose","cancellation request","closing"]},
+{"id":14,"level":"A2","type":"formal_email","task":"Request information about public transport tickets.","must_include":["greeting","questions","purpose","closing"]},
+{"id":15,"level":"A2","type":"formal_email","task":"Ask about job opening in a supermarket.","must_include":["greeting","purpose","questions","closing"]},
+{"id":16,"level":"A2","type":"formal_email","task":"Write to a company asking about delivery delay.","must_include":["greeting","problem description","question","closing"]},
+{"id":17,"level":"A2","type":"formal_email","task":"Request appointment with a doctor.","must_include":["greeting","request","time suggestion","closing"]},
+{"id":18,"level":"A2","type":"formal_email","task":"Ask about renting a bike in the city.","must_include":["greeting","questions","purpose","closing"]},
+{"id":19,"level":"A2","type":"formal_email","task":"Ask for refund for a damaged product.","must_include":["problem","request refund","explanation","closing"]},
+{"id":20,"level":"A2","type":"formal_email","task":"Write to a hotel asking about room availability.","must_include":["greeting","questions","purpose","closing"]},
+
+{"id":21,"level":"A2","type":"apartment","task":"Ask landlord about rent price, size, location.","must_include":["greeting","questions","details request","closing"]},
+{"id":22,"level":"A2","type":"apartment","task":"Report a broken heater in your apartment.","must_include":["problem","request repair","polite tone"]},
+{"id":23,"level":"A2","type":"apartment","task":"Ask if pets are allowed in apartment.","must_include":["question","polite tone","closing"]},
+{"id":24,"level":"A2","type":"apartment","task":"Request early move-in date.","must_include":["request","reason","polite tone"]},
+{"id":25,"level":"A2","type":"apartment","task":"Ask about deposit conditions.","must_include":["greeting","questions","closing"]},
+
+{"id":26,"level":"A2","type":"complaint","task":"Complaint about late delivery of a package.","must_include":["problem","explanation","request solution"]},
+{"id":27,"level":"A2","type":"complaint","task":"Complaint about noisy neighbors.","must_include":["problem","explanation","request solution"]},
+{"id":28,"level":"A2","type":"complaint","task":"Complaint about bad restaurant service.","must_include":["problem","explanation","request solution"]},
+{"id":29,"level":"A2","type":"complaint","task":"Complaint about defective product.","must_include":["problem","request replacement","explanation"]},
+{"id":30,"level":"A2","type":"complaint","task":"Complaint about wrong order received.","must_include":["problem","request correction","explanation"]},
+
+{"id":31,"level":"A2","type":"information_request","task":"Ask museum about opening hours and tickets.","must_include":["greeting","questions","purpose","closing"]},
+{"id":32,"level":"A2","type":"information_request","task":"Ask cinema about film schedule.","must_include":["greeting","questions","purpose","closing"]},
+{"id":33,"level":"A2","type":"information_request","task":"Ask library about membership rules.","must_include":["greeting","questions","purpose","closing"]},
+{"id":34,"level":"A2","type":"information_request","task":"Ask sports center about classes.","must_include":["greeting","questions","purpose","closing"]},
+{"id":35,"level":"A2","type":"information_request","task":"Ask city hall about documents needed.","must_include":["greeting","questions","purpose","closing"]},
+
+{"id":36,"level":"B1","type":"formal_email","task":"Apply for part-time job in café.","must_include":["greeting","motivation","experience","closing"]},
+{"id":37,"level":"B1","type":"formal_email","task":"Apply for internship in company.","must_include":["greeting","motivation","experience","closing"]},
+{"id":38,"level":"B1","type":"formal_email","task":"Write motivation email for volunteering.","must_include":["greeting","motivation","skills","closing"]},
+{"id":39,"level":"B1","type":"formal_email","task":"Ask for salary information in job posting.","must_include":["greeting","question","purpose","closing"]},
+{"id":40,"level":"B1","type":"formal_email","task":"Request reference letter from employer.","must_include":["greeting","request","reason","closing"]},
+
+{"id":41,"level":"B1","type":"complaint","task":"Complaint about airline delay.","must_include":["problem","explanation","request compensation"]},
+{"id":42,"level":"B1","type":"complaint","task":"Complaint about lost luggage.","must_include":["problem","explanation","request action"]},
+{"id":43,"level":"B1","type":"complaint","task":"Complaint about internet service issues.","must_include":["problem","explanation","request solution"]},
+{"id":44,"level":"B1","type":"complaint","task":"Complaint about wrong billing.","must_include":["problem","explanation","request correction"]},
+{"id":45,"level":"B1","type":"complaint","task":"Complaint about hotel service.","must_include":["problem","explanation","request solution"]},
+
+{"id":46,"level":"B1","type":"message_friend","task":"Explain why you cannot join trip and suggest alternative.","must_include":["reason","apology","alternative suggestion"]},
+{"id":47,"level":"B1","type":"message_friend","task":"Invite friend to vacation together.","must_include":["invitation","time suggestion","details"]},
+{"id":48,"level":"B1","type":"message_friend","task":"Discuss plans for weekend trip.","must_include":["suggestion","question","planning"]},
+{"id":49,"level":"B1","type":"message_friend","task":"Apologize for misunderstanding with friend.","must_include":["apology","explanation","closing"]},
+{"id":50,"level":"B1","type":"message_friend","task":"Ask friend for advice about studying.","must_include":["question","context","polite tone"]},
+
+{"id":51,"level":"B1","type":"formal_email","task":"Write email to university asking admission requirements.","must_include":["greeting","questions","purpose","closing"]},
+{"id":52,"level":"B1","type":"formal_email","task":"Ask about exchange student program.","must_include":["greeting","questions","purpose","closing"]},
+{"id":53,"level":"B1","type":"formal_email","task":"Request change of exam date.","must_include":["request","reason","polite tone"]},
+{"id":54,"level":"B1","type":"formal_email","task":"Ask for course extension.","must_include":["request","reason","polite tone"]},
+{"id":55,"level":"B1","type":"formal_email","task":"Report problem with online course platform.","must_include":["problem","explanation","request help"]},
+
+{"id":56,"level":"A1","type":"message_friend","task":"Say you are happy about meeting a friend.","must_include":["greeting","emotion","closing"]},
+{"id":57,"level":"A1","type":"message_friend","task":"Ask where your friend lives.","must_include":["question","greeting","closing"]},
+{"id":58,"level":"A1","type":"message_friend","task":"Say you are busy this week.","must_include":["reason","apology","closing"]},
+{"id":59,"level":"A1","type":"message_friend","task":"Ask about friend's job.","must_include":["question","greeting","closing"]},
+{"id":60,"level":"A1","type":"message_friend","task":"Invite friend for coffee.","must_include":["invitation","time suggestion","closing"]}
+
+]
